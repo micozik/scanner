@@ -4,32 +4,16 @@
 ============================================================
   来源：raw.githubusercontent.com 公开存档（共6992条）
   存档最近同步：2026-11-30T23:17:42Z UTC（状态 ok）
-  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约69小时 → 启动实时补抓
+  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约89小时 → 启动实时补抓
   实时补抓⑥[RSS镜像] 全部失败：nitter.net:410、xcancel.com:451、nitter.poast.org:ConnectionError、nitter.privacydev.net:ConnectionError、nitter.tiekoetter.com:200、nitter.space:403、lightbrd.com:403、nitter.kuuro.net:404、nuku.trabun.org:403、rsshub.app:404、rsshub.rssforever.com:503
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twimg.com 失败：ConnectTimeout: HTTPSConnectionPool(host='syndication.twimg.com', port=443):
   实时补抓④[x.com/jina]：0条（x_public_profile+jina_status） 错误1：x.com profile: curl: (22) The requested URL returned error: 403
   🔴 实时补抓也没拿到新推文 → 请用户截图她X主页最新几条发给AI
-  最近72小时：原创 3 条 / 回复 1 条（北京时间）
-
-  ★她这两天在讲什么（提及次数）→ A股对应环节（线索，非买入信号）
-    CPO/光模块 ×6 → 光模块中际旭创300308/新易盛300502/天孚300394｜⚠️模块厂是激光的买方+FCC 3.2T中国模块限制风险，她看好的是西方激光/DSP，不是中国模块
-    激光/光芯片/InP ×5 → 激光芯片(她10/24逐家点评中国扩产，结论:多年短缺、近期无过剩)：源杰688498 仕佳688313 长光华芯688048 华工科技000988(云岭) 东山精密002384(索尔思)
-    算力/云/数据中心 ×2 → 算力链：工业富联601138 浪潮信息000977 + 液冷英维克002837
-    衬底/封装材料 ×1 → 载板/玻纤/MLCC：深南电路002916 中材科技002080 凯盛科技600552 三环集团300408
-    存储/HBM/NOR ×1 → 存储卖方：兆易创新603986(NOR/SLC涨价，她9/14引NOR+100%/SLC+130%) 长鑫科技(DRAM) 设备北方华创002371/中微688012/拓荆688072｜⚠️模组厂佰维/江波龙/德明利是买方，涨价挤压成本
-  提到的代码：$AAPL×1 $ANT×1 $AMZN×1 $JBL×1 $SIVE×1
+  最近48小时：原创 0 条 / 回复 0 条（北京时间）
 
   ── 原创推文（全文，新→旧）──
-  [12-01 07:17] 📝原创 Bottlenecks go brrr: - For the first time in history, $AAPL has been reportedly turned down by Samsung Electro-Mechanics for MLCCs supply over pricing (WallstreetCN) "Otherwise, it is unwilling to reserve dedicated production capacity for Apple" without a price increase - "On
-      https://x.com/aleabitoreddit/status/2127542619102413010
-  [12-01 06:12] 📝原创 I’m so bullish on AI omg - “ $ANT to announce it has cracked advanced data protection encryption” - The Guardian understands Anthropic discovered a way to break a powerful form of encryption designed to be secure against future quantum computers - “The new Anthropic algorithm affects the ML-KEM standard of encryption that has been promoted by the US’s National Institute of Standards and Technology and is now widely used.” $1T in yearly capex spend is pennies to National Security with all these implications
-      https://x.com/aleabitoreddit/status/2127526217817727056
-  [12-01 05:18] 📝原创 Gathered my thoughts... $SIVE is cooking uber hard: - $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization) - WT imminent 100mW orders, with 2-3 more pluggable player introductions. - Hyperscaler discussions to secure significant 100mW capacity reservations - Tier 1 optical module maker in discussion to securing significant 100mW laser capacity (my guess earlier was Innolight/Eoptolink/Cambridge from China channel checks) - Hyperscaler introduced Sivers to multiple Tier 1 Optical Module makers for technical validation into their supply chains. Likely in the pool of these: (Innolight, Eoptolink, Coherent, Lumentum, Accelink, Cambridge). - $JBL likely TA
-      https://x.com/aleabitoreddit/status/2127512596471562497
-  [12-01 06:07] ↩回复 @StocksMathPoker Yes, batman voice scramblers is a necessary part of capex.
-      https://x.com/aleabitoreddit/status/2127524938760532019
 
   ★用法（吃透白毛 2026-10-30）：①她给的是『未来1-3个月什么会稀缺』，不是『今天买什么』；
     ②映射到卖稀缺品的一方，不映射到买方；③她点名的A股当天常20cm→不追（绿的谐波6/5涨停后−35%）；
