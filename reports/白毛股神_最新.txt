@@ -4,35 +4,16 @@
 ============================================================
   来源：raw.githubusercontent.com 公开存档（共6992条）
   存档最近同步：2026-11-30T23:17:42Z UTC（状态 ok）
-  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约176小时 → 启动实时补抓
+  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约189小时 → 启动实时补抓
   实时补抓⑥[RSS镜像] 全部失败：nitter.net:410、xcancel.com:451、nitter.poast.org:ConnectionError、nitter.privacydev.net:ConnectionError、nitter.tiekoetter.com:200、nitter.space:403、lightbrd.com:403、nitter.kuuro.net:404、nuku.trabun.org:403、rsshub.app:404、rsshub.rssforever.com:503
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twimg.com 失败：ConnectTimeout: HTTPSConnectionPool(host='syndication.twimg.com', port=443):
-  实时补抓④[x.com/jina]：5条（x_public_profile+jina_status） 错误1：x.com profile: curl: (22) The requested URL returned error: 403
-  ✅ 实时补抓新增 5 条（下面标【🔴实时】的就是存档里还没有的）
-  最近72小时：原创 5 条 / 回复 0 条（北京时间）
-
-  ★她这两天在讲什么（提及次数）→ A股对应环节（线索，非买入信号）
-    激光/光芯片/InP ×13 → 激光芯片(她10/24逐家点评中国扩产，结论:多年短缺、近期无过剩)：源杰688498 仕佳688313 长光华芯688048 华工科技000988(云岭) 东山精密002384(索尔思)
-    衬底/封装材料 ×12 → 载板/玻纤/MLCC：深南电路002916 中材科技002080 凯盛科技600552 三环集团300408
-    CPO/光模块 ×12 → 光模块中际旭创300308/新易盛300502/天孚300394｜⚠️模块厂是激光的买方+FCC 3.2T中国模块限制风险，她看好的是西方激光/DSP，不是中国模块
-    存储/HBM/NOR ×11 → 存储卖方：兆易创新603986(NOR/SLC涨价，她9/14引NOR+100%/SLC+130%) 长鑫科技(DRAM) 设备北方华创002371/中微688012/拓荆688072｜⚠️模组厂佰维/江波龙/德明利是买方，涨价挤压成本
-    CPU/ARM ×7 → CPU/接口：澜起科技688008 海光信息688041
-    算力/云/数据中心 ×4 → 算力链：工业富联601138 浪潮信息000977 + 液冷英维克002837
-  提到的代码：$AMD×2 $NVDA×2 $AXTI×2 $CRCL×1 $BTC×1 $WDC×1 $SKHY×1 $MU×1 $INTC×1 $MRVL×1 $GOOGL×1 $MXL×1 $COHR×1 $LITE×1
+  实时补抓④[x.com/jina]：0条（x_public_profile+jina_status） 错误1：x.com profile: curl: (22) The requested URL returned error: 403
+  🔴 实时补抓也没拿到新推文 → 请用户截图她X主页最新几条发给AI
+  最近48小时：原创 0 条 / 回复 0 条（北京时间）
 
   ── 原创推文（全文，新→旧）──
-  [12-08 09:27] 🔴实时📝原创 In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that: - "It could not be determined how severe the newly discovered weakness in ellipic curve cryptography is" - "Some of the people familiar with the matter said it was neither theoretical nor would it require quantum computers to mount an attack" - "The issue appeared to only affect a weaker version of ECC" (source: NYT) - "NSA reached out to OpenAI and Anthropic... to ensure that any further work on the topic be tightly restricted to a small, dedicated team that coordinates closely with the spy agency" - "NSA was weighing restrictions on AI driven cryptography research by AI companies" - "U.S. national
-      https://x.com/aleabitoreddit/status/2130112049921589381
-  [12-08 07:40] 🔴实时📝原创 ## Serenity on X: "Just to add random color: - DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). HBM and server DRAM -> largest increases, DDR4 slight decline reportedly (consistent with previous exceptions) - HDD, $WDC CEO at UBS: "what we're seeing is a demand, a pull coming from our customers... arrangements up to calendar year 2031." Demand visibility is now extending into 2030s for HDD, "spot prices within a market which is higher than the LTA pricing that we have". Opportunities for ASP hikes there. - MLCCs (Samsung Electro-Mechanics, Murata, etc): "Yageo (2327) and Walsin Technology (2492), have gradually raised quotations for general-purpos
-      https://x.com/aleabitoreddit/status/2130085192387940411
-  [12-07 22:16] 🔴实时📝原创 ## Serenity on X: "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. A hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the world's GaAs substrates (for lasers), via capacity agreements while TAM is still spare change. Right now, state of the industry is pretty peaceful: Yole group this month stated "GaAs settles into a stable, well-supplied niche." (not many LTAs being signed or capacity expansions planned) Some GaAs facilities even getting redirected toward InP, so no real bottleneck here. But just anticipating all the use cases like VCSEL CPO/NPO, or others that Furukawa Electric, Broadcom, Lumen
-      https://x.com/aleabitoreddit/status/2129943157307793810
-  [12-06 21:37] 🔴实时📝原创 Citing industry dynamics from $LITE, $COHR, and others: Digitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027. With supply unlikely to ease significantly before 2029” - “Global shipments of pluggable optical transceivers to reach 166 million units in 2027, led by 800G and 1.6T products.” (Similar to what $MXL cited at 160-200M units) - “Pluggable transceivers are expected to remain the dominant architecture in 2027” - “Growing adoption of CPO and NPO is expected to add to laser demand even as suppliers expand production capacity.” - “forecasts shipments of 4.3 million NPO optical ports and 3.5 million CPO optical ports in 2027.“ I have m
-      https://x.com/aleabitoreddit/status/2129570968603656671
-  [12-06 13:08] 🔴实时📝原创 ## Post ## Serenity on X: "$AXTI at UBS: - "Really, there's only three indium phosphide core suppliers in the world" (AXT, Sumitomo, JX) - "Some of the people we're dealing with right now are telling us to expect, from scale-out to scale-up, we need to be looking at 100x the number of indium phosphine substrates." - "The demand between, let's call it day zero, 2025 (when I posted discovery), the demand has gone at least 10x. And this is just scale-out" "We are struggling to keep up with supply on scale-out" - Hints at IPO for subsidiary on Hong Kong Stock exchange in 2027 (major major valuation unlock) - "We are seeing some near-packed optics coming sooner than co-packed optics. We are proba
-      https://x.com/aleabitoreddit/status/2129442822977958041
 
   ★用法（吃透白毛 2026-10-30）：①她给的是『未来1-3个月什么会稀缺』，不是『今天买什么』；
     ②映射到卖稀缺品的一方，不映射到买方；③她点名的A股当天常20cm→不追（绿的谐波6/5涨停后−35%）；
