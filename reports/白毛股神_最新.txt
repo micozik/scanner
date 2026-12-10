@@ -4,35 +4,31 @@
 ============================================================
   来源：raw.githubusercontent.com 公开存档（共6992条）
   存档最近同步：2026-11-30T23:17:42Z UTC（状态 ok）
-  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约216小时 → 启动实时补抓
+  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约226小时 → 启动实时补抓
   实时补抓⑥[RSS镜像] 全部失败：nitter.net:410、xcancel.com:451、nitter.poast.org:ConnectionError、nitter.privacydev.net:ConnectionError、nitter.tiekoetter.com:200、nitter.space:403、lightbrd.com:403、nitter.kuuro.net:404、nuku.trabun.org:403、rsshub.app:404、rsshub.rssforever.com:503
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twimg.com 失败：ConnectTimeout: HTTPSConnectionPool(host='syndication.twimg.com', port=443):
-  实时补抓④[x.com/jina]：7条（x_public_profile+jina_status） 错误1：x.com profile: curl: (22) The requested URL returned error: 403
-  ✅ 实时补抓新增 7 条（下面标【🔴实时】的就是存档里还没有的）
-  最近48小时：原创 6 条 / 回复 0 条（北京时间）
+  实时补抓④[x.com/jina]：5条（x_public_profile+jina_status） 错误3：x.com profile: curl: (22) The requested URL returned error: 403
+  ✅ 实时补抓新增 5 条（下面标【🔴实时】的就是存档里还没有的）
+  最近72小时：原创 4 条 / 回复 0 条（北京时间）
 
   ★她这两天在讲什么（提及次数）→ A股对应环节（线索，非买入信号）
-    激光/光芯片/InP ×10 → 激光芯片(她10/24逐家点评中国扩产，结论:多年短缺、近期无过剩)：源杰688498 仕佳688313 长光华芯688048 华工科技000988(云岭) 东山精密002384(索尔思)
-    算力/云/数据中心 ×6 → 算力链：工业富联601138 浪潮信息000977 + 液冷英维克002837
-    CPO/光模块 ×2 → 光模块中际旭创300308/新易盛300502/天孚300394｜⚠️模块厂是激光的买方+FCC 3.2T中国模块限制风险，她看好的是西方激光/DSP，不是中国模块
-    激光雷达 ×1 → 激光雷达：禾赛(美股HSAI)/速腾(港股) → A股上游看光芯片
-  提到的代码：$SPCX×3 $SNG×1 $AXTI×1 $SIVE×1 $ATEX×1 $COHR×1 $NVDA×1 $LITE×1 $AEVA×1
+    激光/光芯片/InP ×6 → 激光芯片(她10/24逐家点评中国扩产，结论:多年短缺、近期无过剩)：源杰688498 仕佳688313 长光华芯688048 华工科技000988(云岭) 东山精密002384(索尔思)
+    CPO/光模块 ×3 → 光模块中际旭创300308/新易盛300502/天孚300394｜⚠️模块厂是激光的买方+FCC 3.2T中国模块限制风险，她看好的是西方激光/DSP，不是中国模块
+    算力/云/数据中心 ×2 → 算力链：工业富联601138 浪潮信息000977 + 液冷英维克002837
+    存储/HBM/NOR ×1 → 存储卖方：兆易创新603986(NOR/SLC涨价，她9/14引NOR+100%/SLC+130%) 长鑫科技(DRAM) 设备北方华创002371/中微688012/拓荆688072｜⚠️模组厂佰维/江波龙/德明利是买方，涨价挤压成本
+  提到的代码：$SPCX×2 $MU×1 $KEYS×1 $AAOI×1 $AXTI×1 $ATEX×1
 
   ── 原创推文（全文，新→旧）──
-  [12-09 23:03] 🔴实时📝原创 AI space bottlenecks like Singulus ($SNG) went brrr today
-      https://x.com/aleabitoreddit/status/2130679803691065401
+  [12-10 11:35] 🔴实时📝原创 $KEYS から $MU まで、いろんなブースのノベルティ集めが楽しいw SEMICON Japanで日本の友達にも会えて嬉しい！
+      https://x.com/aleabitoreddit/status/2130869030210986467
+  [12-10 09:48] 🔴实时📝原创 ## Serenity on X: "$AAOI at TMT conference: - “In my 30 years at AOI, I have not seen a chasm in terms of the viewpoint of the investment community relative to our industry There's a giant disconnect there… the last 10 days, I've sat down with customers who are saying, "Build, build. We need more." And I come to a conference and they say, "Wow, why are you guys building?" So, it's going to be interesting how that plays out. Sentiment will have to converge, right? Sooner or later.” - “I think the situation with DSPs is not a situation of sort of global overall shortage.” “We had an example in the Q4, where one of our customers changed their demand. they decided to pull 1.6T in earlier” - “The
+      https://x.com/aleabitoreddit/status/2130841997556720071
   [12-09 20:53] 🔴实时📝原创 This is going to the Serenity HALL OF FAME alongside $AXTI With reports $SPCX looking to acquire ATEX FOR the EXACT same 900 MHz spectrum 3 days later… Ahhhhhhh!!!! I was going to save space bottleneck ideas for 2027 but decided to share 1-2 early. And it’s already turning out golden
       https://x.com/aleabitoreddit/status/2130647132386537603
-  [12-09 20:25] 🔴实时📝原创 ## Post ## Serenity on X: "Woahhh few days after I made the post about how to bottleneck Elon Musk’s $SPCX. And that $ATEX would likely to be acquired. Bloomberg reported SpaceX was looking to acquire ATEX. I feel like a legend" ## Conversation * [](https://x.com/aleabitoreddit) Woahhh few days after I made the post about how to bottleneck Elon Musk’s $SPCX. And that $ATEX would likely to be acquired. Bloomberg reported SpaceX was looking to acquire ATEX. I feel like a legend [](https://x.com/aleabitoreddit) A fun trade theme would be: How do you frontrun El… * And $SIVE's time will come as well. * Sorry to burst your bubble, but Bloomberg probably saw your post and then wrote a fake article
+  [12-09 20:25] 🔴实时📝原创 Woahhh few days after I made the post about how to bottleneck Elon Musk’s $SPCX. And that $ATEX would likely to be acquired. Bloomberg reported SpaceX was looking to acquire ATEX. I feel like a legend
       https://x.com/aleabitoreddit/status/2130640040632218011
-  [12-09 17:36] 🔴实时📝原创 ## Post ## Serenity on X: "This is just speculation, but I’m guessing hyperscalers are going to secure a lot more lower range lasers. Given a lot of overlapping demand cycles over next few years. A newer example I’m seeing is an emerging architectural path to push 400mW - 800mW+ with lower laser ranges. Like 100mW+ SOA as a $LITE $COHR UHP single emitter workaround. I think hyperscalers aren’t too happy about the bottlenecks $NVDA caused into 2030 so they’re working on alternatives: Eg. one example is $AEVA + OE players (hyperscaler development) on SOA amplifiers to reach 600mW+ Eg. Innolume 100mW -> SOA -> 850mW Eg. Sumitomo Electric ~100mW -> SOA -> 400mW For capacity allocation, there’s o
-      https://x.com/aleabitoreddit/status/2130597445302366566
-  [12-09 16:38] 🔴实时📝原创 ## Post ## Serenity on X: "Just an observation, I find AI supply chains hilarious that a core part of $SPCX / Elon’s plans around US Solar and orbital DCs Revolve around some random $350m company out in Germany" ## Conversation * [](https://x.com/aleabitoreddit) Just an observation, I find AI supply chains hilarious that a core part of $SPCX / Elon’s plans around US Solar and orbital DCs Revolve around some random $350m company out in Germany China really is incredible! We need to step up our game in America in many areas, solar being particularly critical. Tesla and SpaceX are building towards 100GW/year production capacity each. Still far below China, which has a~1500GW/year capacity, but 
-      https://x.com/aleabitoreddit/status/2130582881840029932
-  [12-09 08:55] 🔴实时📝原创 ## Log in or sign up for X See what’s happening and join the conversation Continue with phone Continue with Google Continue with Google. Opens in new tab or Log in with username or email
-      https://x.com/aleabitoreddit/status/2130466440453210469
 
   ★用法（吃透白毛 2026-10-30）：①她给的是『未来1-3个月什么会稀缺』，不是『今天买什么』；
     ②映射到卖稀缺品的一方，不映射到买方；③她点名的A股当天常20cm→不追（绿的谐波6/5涨停后−35%）；
