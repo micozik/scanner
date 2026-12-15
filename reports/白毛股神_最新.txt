@@ -4,16 +4,30 @@
 ============================================================
   来源：raw.githubusercontent.com 公开存档（共6992条）
   存档最近同步：2026-11-30T23:17:42Z UTC（状态 ok）
-  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约341小时 → 启动实时补抓
+  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约352小时 → 启动实时补抓
   实时补抓⑥[RSS镜像] 全部失败：nitter.net:410、xcancel.com:451、nitter.poast.org:ConnectionError、nitter.privacydev.net:ConnectionError、nitter.tiekoetter.com:200、nitter.space:403、lightbrd.com:403、nitter.kuuro.net:404、nuku.trabun.org:403、rsshub.app:404、rsshub.rssforever.com:503
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twimg.com 失败：ConnectTimeout: HTTPSConnectionPool(host='syndication.twimg.com', port=443):
-  实时补抓④[x.com/jina]：0条（x_public_profile+jina_status） 错误1：x.com profile: curl: (22) The requested URL returned error: 403
-  🔴 实时补抓也没拿到新推文 → 请用户截图她X主页最新几条发给AI
-  最近48小时：原创 0 条 / 回复 0 条（北京时间）
+  实时补抓④[x.com/jina]：6条（x_public_profile+jina_status）
+  ✅ 实时补抓新增 6 条（下面标【🔴实时】的就是存档里还没有的）
+  最近72小时：原创 2 条 / 回复 0 条（北京时间）
+
+  ★她这两天在讲什么（提及次数）→ A股对应环节（线索，非买入信号）
+    人形机器人/物理AI ×6 → 机器人：宇树688836(她的估值基准) 绿的谐波688017(6/5她点名当天20cm，之后−35%) 雷赛002979 双环002472｜她最看好的是美股Agility
+    激光/光芯片/InP ×4 → 激光芯片(她10/24逐家点评中国扩产，结论:多年短缺、近期无过剩)：源杰688498 仕佳688313 长光华芯688048 华工科技000988(云岭) 东山精密002384(索尔思)
+    衬底/封装材料 ×2 → 载板/玻纤/MLCC：深南电路002916 中材科技002080 凯盛科技600552 三环集团300408
+    存储/HBM/NOR ×1 → 存储卖方：兆易创新603986(NOR/SLC涨价，她9/14引NOR+100%/SLC+130%) 长鑫科技(DRAM) 设备北方华创002371/中微688012/拓荆688072｜⚠️模组厂佰维/江波龙/德明利是买方，涨价挤压成本
+  提到的代码：$RKLB×1 $VSAT×1 $TSLA×1 $SNDK×1 $SIVE×1 $SOI×1 $AXTI×1
 
   ── 原创推文（全文，新→旧）──
+  [12-14 21:57] 🔴实时📝原创 Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program. Viasat also has an additional $1B in satellite purchase options. Cool to see Flatellite start to scale before Neutron medium lift in 2027… Rocketlab is probably one of the most unique companies out there
+      https://x.com/aleabitoreddit/status/2132475146422391275
+  [12-14 16:11] 🔴实时📝原创 ## Post ## Serenity on X: "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first: Such your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just random examples). Your upstream bottlenecks dynamics are slightly different though: - Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up. Humanoids are still actively evolving like Optimus, removing many players in the supply chain (eg. rare earth motor substitution) + vertical integration (eg. Tesla buying
+      https://x.com/aleabitoreddit/status/2132387979599712460
+
+  ── Substack 长文/笔记（最新5篇）──
+  [19 May 2026 10:42] Sivers: The Undiscovered CPO Laser Chokepoint + Customer Mapping  https://aleabitoreddit.substack.com/p/sivers-semi-sive-the-cpo-laser-supplier
 
   ★用法（吃透白毛 2026-10-30）：①她给的是『未来1-3个月什么会稀缺』，不是『今天买什么』；
     ②映射到卖稀缺品的一方，不映射到买方；③她点名的A股当天常20cm→不追（绿的谐波6/5涨停后−35%）；
