@@ -4,27 +4,35 @@
 ============================================================
   来源：raw.githubusercontent.com 公开存档（共6992条）
   存档最近同步：2026-11-30T23:17:42Z UTC（状态 ok）
-  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约399小时 → 启动实时补抓
+  ⚠️ 存档最新一条 2026-11-30T23:17 UTC，已停更约409小时 → 启动实时补抓
   实时补抓⑥[RSS镜像] 全部失败：nitter.net:410、xcancel.com:451、nitter.poast.org:ConnectionError、nitter.privacydev.net:ConnectionError、nitter.tiekoetter.com:200、nitter.space:403、lightbrd.com:403、nitter.kuuro.net:404、nuku.trabun.org:403、rsshub.app:404、rsshub.rssforever.com:503
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twitter.com：连续429（限流）
   实时补抓⑤[syndication] syndication.twimg.com 失败：ConnectTimeout: HTTPSConnectionPool(host='syndication.twimg.com', port=443):
-  实时补抓④[x.com/jina]：3条（x_public_profile+jina_status） 错误3：x.com profile: curl: (22) The requested URL returned error: 403
-  ✅ 实时补抓新增 3 条（下面标【🔴实时】的就是存档里还没有的）
-  最近48小时：原创 3 条 / 回复 0 条（北京时间）
+  实时补抓④[x.com/jina]：6条（x_public_profile+jina_status） 错误1：x.com profile: curl: (22) The requested URL returned error: 403
+  ✅ 实时补抓新增 6 条（下面标【🔴实时】的就是存档里还没有的）
+  最近72小时：原创 6 条 / 回复 0 条（北京时间）
 
   ★她这两天在讲什么（提及次数）→ A股对应环节（线索，非买入信号）
     激光/光芯片/InP ×33 → 激光芯片(她10/24逐家点评中国扩产，结论:多年短缺、近期无过剩)：源杰688498 仕佳688313 长光华芯688048 华工科技000988(云岭) 东山精密002384(索尔思)
+    算力/云/数据中心 ×4 → 算力链：工业富联601138 浪潮信息000977 + 液冷英维克002837
     CPO/光模块 ×4 → 光模块中际旭创300308/新易盛300502/天孚300394｜⚠️模块厂是激光的买方+FCC 3.2T中国模块限制风险，她看好的是西方激光/DSP，不是中国模块
-    算力/云/数据中心 ×3 → 算力链：工业富联601138 浪潮信息000977 + 液冷英维克002837
     衬底/封装材料 ×2 → 载板/玻纤/MLCC：深南电路002916 中材科技002080 凯盛科技600552 三环集团300408
-  提到的代码：$SIVE×2 $GFS×1 $AAOI×1
+    CPU/ARM ×2 → CPU/接口：澜起科技688008 海光信息688041
+    存储/HBM/NOR ×1 → 存储卖方：兆易创新603986(NOR/SLC涨价，她9/14引NOR+100%/SLC+130%) 长鑫科技(DRAM) 设备北方华创002371/中微688012/拓荆688072｜⚠️模组厂佰维/江波龙/德明利是买方，涨价挤压成本
+  提到的代码：$SIVE×2 $WOLF×1 $MU×1 $GFS×1 $AAOI×1 $NVDA×1 $NXP×1 $ANET×1 $CSCO×1 $FTNT×1 $INTC×1 $LSCC×1 $RMBS×1 $AMD×1 $MRVL×1 $GOOGL×1 $ANT×1
 
   ── 原创推文（全文，新→旧）──
+  [12-17 22:30] 🔴实时📝原创 Woah this caught me off guard: $MU takes a $200M equity investment in $WOLF. Then announces a $600M deal. - "multi-year agreement focuses on developing 300mm silicon carbide solutions to address thermal challenges in advanced packaging" - "Separately, Micron and Wolfspeed intend to collaborate to advance U.S.-based GaN power semi development."
+      https://x.com/aleabitoreddit/status/2133570433459106072
   [12-17 18:38] 🔴实时📝原创 ## Post ## Serenity on X: "It's been a rough ride... but you're going to need a lot of lasers, FAUs, substrates, microlens, and passive components to go from: 133M CW DFB units in 2025 -> 4.071 Billion by 2031 and 3.49M optical engines in 2027 -> 62.9M by 2028 from Trendforce projections. We'll probably see exponential growth in upstream optics, even while aggregate AI capex moderates; both can happen at the same time." ## Conversation * [](https://x.com/aleabitoreddit) It's been a rough ride... but you're going to need a lot of lasers, FAUs, substrates, microlens, and passive components to go from: 133M CW DFB units in 2025 -> 4.071 Billion by 2031 and 3.49M optical engines in 2027 -> 62.9M
       https://x.com/aleabitoreddit/status/2133512043135131871
-  [12-17 10:43] 🔴实时📝原创 ## Post ## Serenity on X: "TIL I'm the 195th most followed person on X at 1.07M followers! Surprised how many familiar faces I saw there! Unfortunately, my follower count has been outperforming my AI stocks lately... 对了，一直想问，X 在国区 App Store 下架后，中文圈的朋友们都还好吗？" ## Conversation * [](https://x.com/aleabitoreddit) TIL I'm the 195th most followed person on X at 1.07M followers! Surprised how many familiar faces I saw there! Unfortunately, my follower count has been outperforming my AI stocks lately... 对了，一直想问，X 在国区 App Store 下架后，中文圈的朋友们都还好吗？ * 姐姐真会开玩笑，希望您一路长虹，您每一篇帖子我都会看，看不懂的我就喂给ai帮我解答，您是我交易路上的启蒙老师，希望您可以分享更多您的看法。 再说一下x下架国区，说实话对我影响不大，我是一个叛逆的人，越限制我会越想体验，我手机现在有muse，geimi ni ，gpt ，也有豆包，dpsk * 一般在X上用简体中文
+  [12-17 11:25] 🔴实时📝原创 Interesting QC exposure basket: Semiconductors & servers: Nuvoton (4919) - $1.39B eMemory (3529) - $7.94B $RMBS - $9.42B Winbond (2344) - $14.62B ASPEED (5274) - $14.65B $LSCC - $24.25B Thales - $58.48B Infineon - $62.92B $NXP - $63.68B $MRVL - $139.77B $INTC - $285.15B $AMD - $752.71B $NVDA - $2.97T Networking equipment: DrayTe (6216) - $50.8M AEWIN (3564) - $110.7M CASwell (6416) - $325.8M D-Link (2332) - $334.4M Lanner Electronics (6245) - $527.1M Zyxel (3704) - $549.3M Sercomm (5388) - $671M Arcadyan (3596) - $968.7M Wistron (6285) $3.40B Accton (2345) - $28.71B $FTNT - $127.94B $ANET - $257.87B $CSCO - $473.69B Source: Trendforce. I personally prefer high-beta, so these are the ones I e
+      https://x.com/aleabitoreddit/status/2133403101831004532
+  [12-17 10:43] 🔴实时📝原创 TIL I'm the 195th most followed person on X at 1.07M followers! Surprised how many familiar faces I saw there! Unfortunately, my follower count has been outperforming my AI stocks lately... 对了，一直想问，X 在国区 App Store 下架后，中文圈的朋友们都还好吗？
       https://x.com/aleabitoreddit/status/2133392561670848787
+  [12-17 00:48] 🔴实时📝原创 $GOOGL just unveiled Gemini Titanium today for cyberdefense. Think we'll see a lot more domain specific frontier models emerge as seen with Titanium. But nice to see Google team cooking vs. $ANT and OpenAI lately.
+      https://x.com/aleabitoreddit/status/2133242861177200915
   [12-16 23:27] 🔴实时📝原创 Trendforce: “EML and CW-DFB LD Chips Become Strategic Assets in the AI Era “Demand Set to Reach 4.95 Billion Units by 2031”, with CW DFBs making up 4.071B of that. $SIVE capacity expansion plan to 300m CW DFB lasers ($1.5-$2B annual laser capacity off 100mW blend), starts to make a lot more sense when you look at overwhelming demand projections? Also, what a beautiful exponential looking chart to show the nuances of upstream laser supplier growth… despite moderating AI capex.
       https://x.com/aleabitoreddit/status/2133222552076243411
 
